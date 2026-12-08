@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonibek Qodirov — Frontend Developer | React, Next.js, TypeScript</title>
+  <meta name="description" content="Frontend Developer building internal banking web applications with React, Next.js, and TypeScript at AnorBank. Open to roles in Dubai, UAE." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo"><span>&lt;</span>Jonibek.dev<span>/&gt;</span></a>
+      <nav class="nav-links">
+        <a href="#skills" data-i18n="nav_skills">Tech Stack</a>
+        <a href="#experience" data-i18n="nav_experience">Experience</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#education" data-i18n="nav_education">Education</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language and RTL direction">
+          <span class="lang-icon">🌐</span>
+          <span id="langLabel">العربية (RTL)</span>
+        </button>
+        <a href="#contact" class="nav-cta" data-i18n="nav_contact">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span data-i18n="hero_badge">Open to Frontend Developer roles in Dubai, UAE (Relocation / Remote)</span>
+        </div>
+        <h1 data-i18n="hero_name">Jonibek Qodirov</h1>
+        <div class="hero-role" data-i18n="hero_role">Frontend Developer | React · Next.js · TypeScript | Internal Banking Platforms at AnorBank</div>
+        <p class="hero-summary" data-i18n="hero_summary">
+          Junior Frontend Developer building production internal web applications for bank staff at AnorBank—covering operations control, internal CRM, and role-based admin screens. Joined as an intern in July 2026 and promoted to a full-time role after three months.
+        </p>
+
+        <div class="hero-meta">
+          <span data-i18n="meta_location">📍 Tashkent, Uzbekistan (Open to Relocation to Dubai)</span>
+          <span dir="ltr">📞 +998 90 111 4122</span>
+          <span dir="ltr">✉️ jonibekqodirovv@gmail.com</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://www.linkedin.com/in/jonibek-qodirov" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_linkedin">LinkedIn Profile</a>
+          <a href="https://github.com/Jonibekweb01" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="btn_github">GitHub (Jonibekweb01)</a>
+          <a href="mailto:jonibekqodirovv@gmail.com" class="btn btn-secondary" data-i18n="btn_email">Send Email</a>
+        </div>
+
+        <div class="highlights">
+          <div class="highlight-card">
+            <div class="highlight-value" data-i18n="hl1_val">AnorBank</div>
+            <div class="highlight-label" data-i18n="hl1_lbl">Internship converted to Full-Time Junior Frontend Developer in 3 months</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-value" data-i18n="hl2_val">RBAC &amp; CRM</div>
+            <div class="highlight-label" data-i18n="hl2_lbl">Permission-based internal banking tools &amp; data-heavy UI workflows</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-value" data-i18n="hl3_val">400+ Learners</div>
+            <div class="highlight-label" data-i18n="hl3_lbl">2 years teaching Frontend &amp; reviewing code across IT academies</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-value" data-i18n="hl4_val">EN / AR RTL</div>
+            <div class="highlight-label" data-i18n="hl4_lbl">Bilingual LTR/RTL interface support + English, Russian &amp; Uzbek</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="skills_tag">Core Capabilities</span>
+          <h2 class="section-title" data-i18n="skills_title">Technical Stack &amp; Engineering Practices</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 data-i18n="skill_g1">Core Frontend &amp; Localization</h3>
+            <div class="tags">
+              <span class="tag primary">React.js</span>
+              <span class="tag primary">Next.js</span>
+              <span class="tag primary">TypeScript</span>
+              <span class="tag primary">JavaScript (ES6+)</span>
+              <span class="tag primary">Arabic RTL &amp; i18n</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Ant Design</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skill_g2">State, Data &amp; Architecture</h3>
+            <div class="tags">
+              <span class="tag primary">TanStack Query</span>
+              <span class="tag primary">Redux Toolkit</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Role-Based Access Control (RBAC)</span>
+              <span class="tag">Reusable Component Systems</span>
+              <span class="tag">Pagination &amp; Caching</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skill_g3">Testing &amp; Workflow</h3>
+            <div class="tags">
+              <span class="tag primary">Jest</span>
+              <span class="tag primary">Vitest</span>
+              <span class="tag primary">React Testing Library</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Peer Code Review</span>
+              <span class="tag">Agile / Scrum</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="exp_tag">Career History</span>
+          <h2 class="section-title" data-i18n="exp_title">Work Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="exp-card featured-exp">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role" data-i18n="exp1_role">Junior Frontend Developer</div>
+                <div class="exp-company" data-i18n="exp1_comp">ANORBANK · Full-Time</div>
+              </div>
+              <span class="exp-date" data-i18n="exp1_date">Oct 2026 – Present · Tashkent, Uzbekistan</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp1_b1">Develop and maintain internal web applications used by bank staff for grant/cash-operations control and internal CRM workflows using React, Next.js, and TypeScript.</li>
+              <li data-i18n="exp1_b2">Work within a role-based access control (RBAC) model, implementing permission checks so each user role sees the appropriate screens, menus, and actions.</li>
+              <li data-i18n="exp1_b3">Build reusable UI components (data tables, filters, forms, and modals) and integrate REST APIs via TanStack Query and Redux Toolkit with caching, pagination, and error handling.</li>
+              <li data-i18n="exp1_b4">Write unit and component tests with Jest, Vitest, and React Testing Library, resolving edge-case bugs with QA and backend engineers in Scrum sprints.</li>
+            </ul>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role" data-i18n="exp2_role">Frontend Developer Intern</div>
+                <div class="exp-company" data-i18n="exp2_comp">ANORBANK · Head Office</div>
+              </div>
+              <span class="exp-date" data-i18n="exp2_date">Jul 2026 – Sep 2026 · Tashkent, Uzbekistan</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp2_b1">Selected for a three-month frontend internship, contributing to production React, Next.js, and TypeScript repositories under senior developer code reviews.</li>
+              <li data-i18n="exp2_b2">Participated in sprint planning, Git workflows, and QA cycles—earning a full-time Junior Frontend Developer offer upon completion.</li>
+            </ul>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role" data-i18n="exp3_role">IT Instructor (Promoted from Support Teacher)</div>
+                <div class="exp-company" data-i18n="exp3_comp">CoddyCamp IT Academy</div>
+              </div>
+              <span class="exp-date" data-i18n="exp3_date">Jun 2024 – Jan 2026 · Tashkent, Uzbekistan</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp3_b1">Started as Support Teacher (Jun 2024 – Jan 2025) and promoted to IT Instructor in Jan 2025 (reaching Level 3 on the 5-level instructor scale in Sep 2025).</li>
+              <li data-i18n="exp3_b2">Taught modern frontend development to 200+ learners through hands-on projects and conducted structured code reviews focused on readability and debugging.</li>
+            </ul>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role" data-i18n="exp4_role">Information Technology Instructor</div>
+                <div class="exp-company" data-i18n="exp4_comp">Best School &amp; PDP Junior</div>
+              </div>
+              <span class="exp-date" data-i18n="exp4_date">Jan 2026 – Mar 2026 · Tashkent, Uzbekistan</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp4_b1">Taught HTML, CSS, JavaScript, and React to 150+ learners at Best School and web fundamentals to 50+ beginner students at PDP Junior through practical mini-projects.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="proj_tag">Selected Work</span>
+          <h2 class="section-title" data-i18n="proj_title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <div>
+              <span class="project-badge" data-i18n="p1_badge">Enterprise / Fintech + Arabic RTL</span>
+              <h3 data-i18n="p1_title">Banking-Style Admin &amp; Operations Dashboard</h3>
+              <p data-i18n="p1_desc">
+                Role-based internal operations interface featuring permission-aware navigation, multi-filter data tables, EN/AR RTL layout switching, and unit/component tests.
+              </p>
+              <div class="tags" style="margin-bottom: 16px;">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">TanStack Query</span>
+                <span class="tag">RBAC</span>
+                <span class="tag">Arabic RTL</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <div class="project-links">
+                <a href="https://github.com/Jonibekweb01" target="_blank" rel="noopener" data-i18n="link_github">View on GitHub →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div>
+              <span class="project-badge" data-i18n="p2_badge">Full-Featured Web App</span>
+              <h3 data-i18n="p2_title">Taigo — Kanban Task Management Platform</h3>
+              <p data-i18n="p2_desc">
+                Collaborative Kanban workspace with drag-and-drop board columns, optimistic UI updates, task assignment, comments, and attachment workflows.
+              </p>
+              <div class="tags" style="margin-bottom: 16px;">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Redux Toolkit</span>
+                <span class="tag">Optimistic UI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <div class="project-links">
+                <a href="https://github.com/Jonibekweb01" target="_blank" rel="noopener" data-i18n="link_github">View on GitHub →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div>
+              <span class="project-badge" data-i18n="p3_badge">EdTech Automation</span>
+              <h3 data-i18n="p3_title">JQ Check — Student Attendance &amp; Grading Tool</h3>
+              <p data-i18n="p3_desc">
+                Web platform built to streamline student attendance tracking, grading rubrics, and progress monitoring for IT academy cohorts.
+              </p>
+              <div class="tags" style="margin-bottom: 16px;">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">REST API</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <div class="project-links">
+                <a href="https://jqcheck.vercel.app" target="_blank" rel="noopener" data-i18n="link_demo">Live Demo →</a>
+                <a href="https://github.com/Jonibekweb01" target="_blank" rel="noopener" data-i18n="link_github_short">GitHub →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Languages -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="edu_tag">Credentials</span>
+          <h2 class="section-title" data-i18n="edu_title">Education, Certifications &amp; Languages</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="info-box">
+            <h3 data-i18n="edu_box1">Education &amp; Certifications</h3>
+            <ul class="info-list">
+              <li>
+                <strong data-i18n="edu_uni">Tashkent State University of Economics</strong>
+                <span data-i18n="edu_uni_sub">Bachelor's Degree, International Relations and Affairs (Started Sep 2024 · Distance/Flexible schedule)</span>
+              </li>
+              <li>
+                <strong>Google Cybersecurity Professional Certificate</strong>
+                <span data-i18n="edu_cert1">Coursera / Google — Baseline web &amp; application security awareness</span>
+              </li>
+              <li>
+                <strong>Pre-Security Learning Path Certificate</strong>
+                <span data-i18n="edu_cert2">TryHackMe — Networking &amp; web security fundamentals</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-box">
+            <h3 data-i18n="edu_box2">Languages &amp; Availability</h3>
+            <ul class="info-list">
+              <li>
+                <strong data-i18n="lang_en">English — Professional Working</strong>
+                <span data-i18n="lang_en_sub">Comfortable in technical documentation, code reviews, and international team communication</span>
+              </li>
+              <li>
+                <strong data-i18n="lang_ru">Russian — Full Professional</strong>
+                <span data-i18n="lang_ru_sub">Fluent spoken and written proficiency (advantageous for CIS-founded teams in Dubai)</span>
+              </li>
+              <li>
+                <strong data-i18n="lang_uz">Uzbek — Native</strong>
+                <span data-i18n="lang_uz_sub">Native speaker</span>
+              </li>
+              <li>
+                <strong data-i18n="reloc_title">Relocation &amp; Work Preferences</strong>
+                <span data-i18n="reloc_sub">Based in Tashkent, Uzbekistan · Open to relocation to Dubai/Abu Dhabi (employment visa) or remote UAE roles</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <h2 data-i18n="contact_title">Let's Connect</h2>
+          <p data-i18n="contact_desc">
+            Looking for a Frontend Developer (React, Next.js, TypeScript) for a fintech, banking, or B2B product team in Dubai or remote? Reach out directly via email or LinkedIn.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:jonibekqodirovv@gmail.com" class="btn btn-primary" dir="ltr">jonibekqodirovv@gmail.com</a>
+            <a href="https://www.linkedin.com/in/jonibek-qodirov" target="_blank" rel="noopener" class="btn btn-secondary" dir="ltr">linkedin.com/in/jonibek-qodirov</a>
+            <a href="https://github.com/Jonibekweb01" target="_blank" rel="noopener" class="btn btn-secondary" dir="ltr">github.com/Jonibekweb01</a>
+            <a href="tel:+998901114122" class="btn btn-secondary" dir="ltr">+998 90 111 4122</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" data-i18n="footer_text">
+      © 2026 Jonibek Qodirov · Semantic HTML, CSS Logical Properties &amp; Vanilla JS
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
